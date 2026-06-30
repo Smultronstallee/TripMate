@@ -1,4 +1,5 @@
-import TripCard from './TripCard';
+import TripCard from './DestinationCard';
+import { IoArrowForward } from 'react-icons/io5';
 
 // Dữ liệu mẫu - bạn có thể thay thế bằng dữ liệu từ API
 const sampleTrips = [
@@ -63,7 +64,10 @@ const UpcomingTrip = () => {
             <h5 className="text-lg font-bold text-text-primary">Chuyến đi sắp tới</h5>
             <p className="mt-1 text-text-secondary">Tìm đồng đội cho những hành trình đầy cảm hứng.</p>
           </div>
-          <a href="#" className="text-secondary hover:font-semibold">Xem tất cả</a>
+          <a href="#" className="text-secondary hover:font-semibold flex items-center gap-1">
+            <span>Xem tất cả</span>
+            <IoArrowForward />
+          </a>
         </div>
         <div className="w-full overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]">
           <div className="flex flex-nowrap animate-infinite-scroll hover:[animation-play-state:paused]">

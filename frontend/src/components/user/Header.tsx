@@ -2,22 +2,22 @@ import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { IoMdNotificationsOutline } from 'react-icons/io';
 import { FaRegUserCircle } from 'react-icons/fa';
-import { IoChevronDown, IoAddCircleOutline } from "react-icons/io5";
+import { IoChevronDown, IoAddCircleOutline } from 'react-icons/io5';
 
 const Header = () => {
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 
   const navLinkClass = ({ isActive }: { isActive: boolean }) =>
-    `py-2 text-text-secondary hover:text-primary transition-colors duration-300 ${isActive ? 'text-primary border-b-2 border-primary' : ''}`;
+    `py-2 text-text-secondary hover:text-primary transition-colors duration-300 ${isActive ? 'text-black font-semibold border-b-2 border-primary' : ''}`;
 
   return (
-    <header className="bg-surface shadow-md sticky top-0 z-50">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+   <header className="fixed top-0 left-0 w-full z-50 bg-surface">
+      <div className="w-full px-4 sm:px-10 lg:px-12 ">
         <div className="flex items-center justify-between h-20">
           <div className="flex items-center gap-8">
             {/* Logo */}
             <div className="flex-shrink-0">
-              <Link to="/home" className="text-2xl font-500">
+              <Link to="/home" className="text-2xl font-600">
                 <span className="text-[#5CB3BE]">Trip</span>
                 <span className="text-primary">Mate</span>
               </Link>

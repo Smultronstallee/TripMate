@@ -1,7 +1,0 @@
-<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <style>
-        .text { font: bold 64px 'Nunito Sans', sans-serif; }
-    </style>
-    <path d="M84.3,165.2c-16.5-22-13.3-53.4,9.7-69.9s53.4-13.3,69.9,9.7c16.5,22.9,13.3,53.4-9.7,69.9 C131.3,191.3,99.7,188.1,84.3,165.2z" fill="#3B82F6"/>
-    <text x="10" y="128" class="text" fill="#F59254">TRIPMATE</text>
-</svg>
