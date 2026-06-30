@@ -8,39 +8,39 @@ const Hero = () => {
   return (
     <div>
       {/* Hero Section */}
-      <section 
-        className="relative h-[500px] flex items-center justify-center text-center bg-cover bg-center rounded-xl overflow-hidden -mt-8" 
+      <section
+        className="relative h-[600px] flex items-center justify-center text-center bg-cover bg-center rounded-xl overflow-hidden"
         style={{ backgroundImage: `url(${backgroundImageUrl})` }}
       >
         <div className="absolute inset-0 bg-black opacity-40"></div>
-        <div className="relative z-10 px-4 w-full">
-          <h2 className="text-4xl md:text-5xl text-white mb-8 drop-shadow-lg">
+        <div className="relative z-10 px-4 w-full h-[100px]">
+          <h2 className="text-4xl md:text-5xl text-white mb-6 drop-shadow-lg">
             Khám phá thế giới cùng những người bạn mới
           </h2>
 
           {/* Search Bar */}
-          <div className="bg-white/70 p-2 rounded-full shadow-2xl flex flex-col md:flex-row items-center gap-4 max-w-4xl mx-auto">
+          <div className="bg-white/70 p-2 rounded-xl shadow-2xl flex flex-col md:flex-row items-center gap-4 max-w-4xl mx-auto">
             {/* Destination Input */}
-            <div className="relative w-full bg-white rounded-full">
+            <div className="relative w-full bg-white rounded-xl">
               <FaMapMarkerAlt className="absolute left-5 top-1/2 -translate-y-1/2 text-secondary" />
               <input
                 type="text"
                 placeholder="Bạn muốn đi đâu?"
-                className="w-full pl-12 pr-4 py-4 rounded-full bg-transparent outline-none text-text-primary placeholder:text-text-secondary placeholder:opacity-70"
+                className="w-full pl-12 pr-4 py-4 rounded-xl bg-transparent outline-none text-text-primary placeholder:text-text-secondary placeholder:opacity-70"
               />
             </div>
             {/* Date Input */}
-            <div className="relative w-full bg-white rounded-full">
+            <div className="relative w-full bg-white rounded-xl">
               <FaCalendarAlt className="absolute left-5 top-1/2 -translate-y-1/2 text-secondary" />
               <input
                 type="text"
                 placeholder="Thời gian nào?"
-                className="w-full pl-12 pr-4 py-4 rounded-full bg-transparent outline-none text-text-primary placeholder:text-text-secondary placeholder:opacity-70"
+                className="w-full pl-12 pr-4 py-4 rounded-xl bg-transparent outline-none text-text-primary placeholder:text-text-secondary placeholder:opacity-70"
               />
             </div>
 
             {/* Search Button */}
-            <button className="bg-primary text-white rounded-full hover:bg-opacity-90 transition-colors duration-300 flex-shrink-0 flex items-center gap-2 px-6 py-4">
+            <button className="bg-secondary text-white rounded-xl hover:bg-opacity-90 transition-colors duration-300 flex-shrink-0 flex items-center gap-2 px-6 py-3">
               <FaSearch size={20} />
               <span className="font-semibold text-white">Tìm kiếm</span>
             </button>

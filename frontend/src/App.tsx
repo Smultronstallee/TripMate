@@ -5,6 +5,10 @@ import ResetPassword from './pages/user/ResetPassword'
 import ForgotPassword from './pages/user/ForgotPassword'
 import MainLayout from './components/user/MainLayout'
 import Home from './pages/user/Home'
+import Explore from './pages/user/Explore'
+import Trip from './pages/user/Trip'
+import FavoriteTrip from './pages/user/FavoriteTrip'
+import DetailTrip from './pages/user/DetailTrip'
 
 function App() {
 
@@ -16,9 +20,10 @@ function App() {
           <Route path="/" element={<Home />} />
           {/* Thêm các route khác cần có header ở đây, ví dụ: */}
           <Route path="/home" element={<Home />} />
-          <Route path="/explore" element={<h1>Khám phá</h1>} />
-          <Route path="/trips" element={<h1>Chuyến đi</h1>} />
-          <Route path="/favorites" element={<h1>Yêu thích</h1>} />
+          <Route path="/explore" element={<Explore />} />
+          <Route path="/trips" element={<Trip />} />
+          <Route path="/favorites" element={<FavoriteTrip />} />
+          <Route path="/trips/:id" element={<DetailTrip />} />
         </Route>
 
         {/* Route cho trang đăng ký */}

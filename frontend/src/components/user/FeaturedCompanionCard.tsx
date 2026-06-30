@@ -21,7 +21,7 @@ const FeaturedCompanionCard = ({ avatarUrl, tripCount, name, rating, reviewCount
       <div className="flex items-start gap-3">
         {/* Cột 1: Avatar */}
         <div className="relative flex-shrink-0">
-          <img src={avatarUrl} alt={name} className="w-16 h-16 rounded-full object-cover" />
+          <img src={avatarUrl} alt={name} className="w-12 h-12 rounded-full object-cover" />
           <span className="absolute bottom-0 right-0 bg-success text-white text-[10px] w-5 h-5 flex items-center justify-center rounded-full border-2 border-white">
             {tripCount}
           </span>
@@ -29,7 +29,7 @@ const FeaturedCompanionCard = ({ avatarUrl, tripCount, name, rating, reviewCount
 
         {/* Cột 2: Tên và đánh giá */}
         <div className="flex-grow">
-          <h3 className="font-bold text-base text-text-primary">{name}</h3>
+          <h6 className="font-bold text-sm text-text-primary">{name}</h6>
           <div className="flex items-center gap-1 text-sm text-text-secondary mt-1">
             <FaStar className="text-secondary" />
             <span className="font-semibold text-text-primary">{rating}</span>
@@ -39,7 +39,7 @@ const FeaturedCompanionCard = ({ avatarUrl, tripCount, name, rating, reviewCount
 
         {/* Cột 3: Giới tính và tuổi */}
         <div className="flex-shrink-0">
-          <span className="bg-success text-white text-xs px-2.5 py-1 rounded-[10px]">
+          <span className="bg-success text-white text-xs px-2 py-1 rounded-[10px]">
             {gender}, {age} tuổi
           </span>
         </div>

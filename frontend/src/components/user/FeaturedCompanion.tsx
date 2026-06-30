@@ -1,4 +1,5 @@
 import FeaturedCompanionCard from './FeaturedCompanionCard';
+import { IoArrowForward } from 'react-icons/io5';
 
 // Dữ liệu mẫu - bạn có thể thay thế bằng dữ liệu từ API
 const sampleCompanions = [
@@ -65,16 +66,15 @@ const FeaturedCompanion = () => {
             <h5 className="text-lg font-bold text-text-primary">Những người bạn đồng hành nổi bật</h5>
             <p className="mt-1 text-text-secondary">Kết nối với những người có cùng đam mê và tin cậy.</p>
           </div>
-          <a href="#" className="text-secondary hover:font-semibold">Xem tất cả</a>
+          <a href="#" className="text-secondary hover:font-semibold flex items-center gap-1">
+            <span>Xem tất cả</span>
+            <IoArrowForward />
+          </a>
         </div>
-        <div className="w-full overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]">
-          <div className="flex flex-nowrap animate-infinite-scroll hover:[animation-play-state:paused]">
-            {[...sampleCompanions, ...sampleCompanions].map((companion, index) => (
-              <div key={`${companion.id}-${index}`} className="w-[340px] flex-shrink-0 mx-3">
-                <FeaturedCompanionCard {...companion} />
-              </div>
-            ))}
-          </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {sampleCompanions.map((companion) => (
+            <FeaturedCompanionCard key={companion.id} {...companion} />
+          ))}
         </div>
       </div>
     </section>

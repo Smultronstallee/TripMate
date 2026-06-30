@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import TripHotCard from './TripHotCard';
+import { IoArrowForward } from 'react-icons/io5';
 
 // Dữ liệu mẫu - bạn có thể thay thế bằng dữ liệu từ API
 const destinations = [
@@ -25,7 +26,10 @@ const TripHot = () => {
           <div>
             <h5 className="text-lg font-bold text-text-primary">Điểm đến đang Hot</h5>
           </div>
-          <a href="#" className="text-secondary hover:font-semibold">Xem tất cả</a>
+          <a href="#" className="text-secondary hover:font-semibold flex items-center gap-1">
+            <span>Xem tất cả</span>
+            <IoArrowForward />
+          </a>
         </div>
 
         {/* Filters */}
